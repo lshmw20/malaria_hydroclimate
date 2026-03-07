@@ -11,7 +11,7 @@ dhslinked <- read.csv('DHSlinked.csv')
 
 #function to categorise SPEI
 categorise_SPEI <- function(spei_column) {
-  category <- cut(spei_column, breaks = c(-Inf, -1.25, -0.45, 0.45, 1.25, Inf), 
+  category <- cut(spei_column, breaks = c(-Inf, -1.28, -0.43, 0.43, 1.28, Inf), 
                   labels = c("severe drought", "moderate drought", "normal conditions", "moderate wetness", "severe wetness"), 
                   include.lowest = TRUE, right = FALSE)
   return(factor(category, levels = c("normal conditions", "moderate wetness", "severe wetness", "moderate drought", "severe drought"), ordered = FALSE))
